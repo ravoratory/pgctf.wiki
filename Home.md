@@ -1,9 +1,9 @@
 
 Welcome to the pgctf wiki!
-<details>
-<summary>ProblemA</summary>
-flag: pgctf{h3110_w0r1d}
-</details>
+
+ProblemzA
+flag: `pgctf{h3110_w0r1d}`
+
 <details>
 <summary>ProblemB</summary>
 https://ja.wikipedia.org/wiki/Netcat
