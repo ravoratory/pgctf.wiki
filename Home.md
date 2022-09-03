@@ -1,8 +1,7 @@
 
 Welcome to the pgctf wiki!
 
-ProblemzA
-flag: `pgctf{h3110_w0r1d}`
+ProblemA<br>flag: `pgctf{h3110_w0r1d}`
 
 <details>
 <summary>ProblemB</summary>
